@@ -1,0 +1,10 @@
+# SafarSaathi backend – Python 3.12
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0.30,<2.1
+psycopg[binary]>=3.1
+pydantic>=2.7,<3
+PyJWT>=2.8
+bcrypt>=4.1
+httpx>=0.27
+python-multipart>=0.0.9

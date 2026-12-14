@@ -1,0 +1,26 @@
+name: safarsaathi
+description: SafarSaathi – rider/driver Android app and admin web dashboard (Phase 1, increment 1).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1        # TBD-21: Riverpod
+  dio: ^5.7.0                     # HTTP client (SDD §14.4)
+  flutter_secure_storage: ^9.2.2  # refresh token on mobile (SDD §18.1)
+  flutter_map: ^7.0.2             # OpenStreetMap map, markers, route line (FR-BKG-04; no API key)
+  latlong2: ^0.9.1                # coordinates for flutter_map
+  geolocator: ^13.0.1             # GPS pickup (FR-BKG-01)
+  image_picker: ^1.1.2            # document photos (FR-VER-01..03)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
